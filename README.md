@@ -25,6 +25,9 @@ in Roedelheim (near Frankfurt) and used by generations of davveners.
 
 Safa Berura covers Hebrew only. Digits, Latin letters and most general punctuation are not included; use a fallback font.
 
+## Overview
+
+![font overview](/pictures/SafaBerura.png)
 
 ## License
 

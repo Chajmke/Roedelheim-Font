@@ -1,6 +1,6 @@
-**2011 (!) this project was started to restore the famous Roedelheim fonts.** In 2026 first results are visible :-)
+*2011 (!) this project was started to restore the famous Roedelheim fonts.* In 2026 first results are visible :-)
 
- Safa Berura
+# Safa Berura
 
 **Safa Berura** is a Hebrew typeface reconstructed from the type of the *Rödelheim Siddur* (Siddur Safa Berura, Sefat Emet), the Ashkenazi prayer book printed
 in Roedelheim (near Frankfurt) and used by generations of davveners.
@@ -10,7 +10,7 @@ in Roedelheim (near Frankfurt) and used by generations of davveners.
 - Letterforms rebuilt from high-resolution photographs of printed pages: each glyph is averaged from many samples, then vectorised and refined
 - Faithful to the original: stroke weight and proportions measured against the printed page; roof and baseline strokes aligned
 - Complete vocalisation (nikkud), including a distinct *qamats qatan* (U+05C7)
-- Full set of cantillation marks (**te'amim**), including rare accents such as shalshelet, telisha gedola/qetana, pazer and qarney para
+- Full set of cantillation marks (*te'amim*), including rare accents such as shalshelet, telisha gedola/qetana, pazer and qarney para
 - Smart mark positioning via OpenType:
   - accents move one level up or down when a vowel point is present
   - meteg is set beside the vowel, not on top of it

@@ -29,6 +29,10 @@ Safa Berura covers Hebrew only. Digits, Latin letters and most general punctuati
 
 ![font overview](/pictures/SafaBerura.png)
 
+## Webfont
+
+Want to see it online? Go to [talmud.de/siddur](https://talmud.de/siddur/) 
+
 ## License
 
 Safa Berura is licensed under the **SIL Open Font License, Version 1.1** (see `OFL.txt`), with the Reserved Font Name "Safa Berura".

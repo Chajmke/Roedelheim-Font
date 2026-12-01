@@ -46,3 +46,32 @@ affected by the license.
 
 The historical type of the Rödelheim Siddur is in the public domain;
 this digital reconstruction is © 2026 Chajm Guski.
+
+### Release Notes
+
+First of all: nothing is broken anymore, so we get to obsess over individual dots. 
+Welcome to the fine-tuning era.
+
+### 0.30 — "The Tav Retraction"
+- Turns out the tav doesn't do what we thought it did. After 0.27 and 0.28 confidently moved vowels under the tav's stem, a closer look at the actual siddur showed they sit right in the middle, dagesh or not. Reverted. Science is self-correcting; so are we, eventually.
+- The dagesh in ת now sits dead centre at half height, as in the print, instead of drifting low and to the right as if trying to escape.
+
+## 0.29 — "Dalet Joins the Club"
+- Vowels under ד now always sit under the stem, with or without dagesh, just like ר. The printers in Roedelheim were consistent. We are learning.
+
+## 0.28 — "Stem Cell Research"
+- Vowels under ר always sit under the stem (יִשְׂרָאֵל, רַבָּא).
+- With dagesh, all vowels under ד (and, briefly and wrongly, ת) move under the stem.
+
+## 0.27 — "Tav, Too?"
+- Extended the hiriq-under-the-stem rule to תּ. See 0.30 for how that went.
+
+## 0.26 — "Hiriq Goes Right"
+- In דּ the hiriq now sits under the stem instead of colliding visually with the dagesh, as faithfully observed in אַדִּירִים.
+
+## 0.25 — "Holam Male, Done Properly"
+- The holam on ו now sits on top of the head, right above the stem, exactly where the siddur puts it, instead of hovering at the tip of the head like an indecisive fly.
+
+## 0.24 — "Personal Space"
+- Vowels under ע moved to the right arm, so the tsere no longer flirts with the ayin's tail.
+- The holam next to ל now keeps a respectful distance from the ascender.
